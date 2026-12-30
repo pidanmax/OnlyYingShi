@@ -11,7 +11,7 @@ import 'package:material_ui/material_ui.dart';
 void main() {
   test('v143 version sync', () {
     expect(kAppVersion, '1.4.22');
-    expect(kAppBuildNumber, 62);
+    expect(kAppBuildNumber, 63);
     expect(
       File('pubspec.yaml').readAsStringSync(),
       contains('version: 1.4.22+63'),
